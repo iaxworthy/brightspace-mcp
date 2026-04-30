@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Session cookies — never commit these
+~/.brightspace-mcp/
+*-session.json
+
+# macOS
+.DS_Store
+
+# Editor
+.cursor/
+.vscode/
+*.swp
